@@ -15,4 +15,4 @@
 
 La publicació d’aquest repositori no publica ni canvia els permisos dels complements originals de ChatGPT.
 
-Comprova la nova categoria Multimèdia i les indicacions sobre permisos i crèdits. No publiques encara si queda pendent la revisió de llicència.
+Comprova la categoria Multimèdia i les indicacions sobre permisos i crèdits. No publiques encara si queda pendent la revisió de llicència.

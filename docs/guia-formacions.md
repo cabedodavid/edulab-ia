@@ -35,6 +35,6 @@ Anota: repte, etapa, complements emprats, temps, errors detectats, correccions, 
 ## Estat
 Dues proves inicials positives comunicades per la persona creadora: pensament computacional en Infantil i exemples de programació i robòtica per a formació docent, amb propostes d’interconnexió guiades. Validació externa reservada a les formacions. No equival a verificació exhaustiva de tots els complements.
 
-## Nova categoria Multimèdia
+## Producció multimèdia
 
-Els reptes 08–13 permeten validar els cinc perfils nous. No cal generar contingut de pagament: accepteu briefs, prompts, guions i storyboards com a productes de planificació. Si s’usen serveis externs, reviseu permisos, crèdits, llicències, accés i protecció de dades. Video Generator només planifica i ofereix enllaços externs. Registreu el funcionament real, sense confondre propostes amb fitxers generats. Consulteu [la guia multimèdia](multimedia.md).
+Els reptes 08–13 permeten validar els cinc perfils multimèdia. No cal generar contingut de pagament: accepteu briefs, prompts, guions i storyboards com a productes de planificació. Si s’usen serveis externs, reviseu permisos, crèdits, llicències, accés i protecció de dades. Video Generator només planifica i ofereix enllaços externs. Registreu el funcionament real, sense confondre propostes amb fitxers generats. Consulteu [la guia multimèdia](multimedia.md).

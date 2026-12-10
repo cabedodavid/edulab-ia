@@ -1,0 +1,236 @@
+[
+  {
+    "slug": "aulalab",
+    "name": "AulaLab",
+    "group": "Planificació",
+    "version": "0.3.0",
+    "description": "Genera activitats didàctiques multinivell de qualsevol matèria i etapa.",
+    "prompt": "Crea tres activitats multinivell sobre les fraccions per a 5é de Primària, amb solucionari.",
+    "file": "aulalab-v0.3.0.zip",
+    "sha256": "4f9f19239770ce530e55e4f1af7525f07ac2187a779a4babb0e4722110c033d3"
+  },
+  {
+    "slug": "situaccio",
+    "name": "SituLab",
+    "group": "Planificació",
+    "version": "0.3.0",
+    "description": "Dissenya situacions d’aprenentatge contextualitzades amb avaluació competencial.",
+    "prompt": "Dissenya una situació d’aprenentatge sobre el consum responsable d’aigua.",
+    "file": "situaccio-v0.3.0.zip",
+    "sha256": "b3e9a5ed48bca24cbf258e63a0f5c0c77a46a52319fe3274f29e1035d195179b",
+    "previous_name": "SituAcció"
+  },
+  {
+    "slug": "curriculum-360",
+    "name": "CurrículumLab",
+    "group": "Planificació",
+    "version": "0.3.0",
+    "description": "Elabora programacions generals de matèria, àmbit o mòdul amb traçabilitat curricular.",
+    "prompt": "Prepara una programació anual de Tecnologia i Digitalització amb referències curriculars verificades.",
+    "file": "curriculum-360-v0.3.0.zip",
+    "sha256": "fba56d477cb46175abd1e4d8efb2962875cf3420fc0da08fb810900c72eaaad7",
+    "previous_name": "Currículum 360"
+  },
+  {
+    "slug": "aula-a-aula",
+    "name": "SessióLab",
+    "group": "Planificació",
+    "version": "0.3.0",
+    "description": "Converteix programacions i objectius en seqüències i sessions adaptades al grup.",
+    "prompt": "Concreta la primera situació d’aprenentatge en sis sessions amb evidències.",
+    "file": "aula-a-aula-v0.3.0.zip",
+    "sha256": "3a3cef2f9ee48f1967c485bb06f74fff3c20e04b016fb918e358da6cd2669439",
+    "previous_name": "Aula a Aula"
+  },
+  {
+    "slug": "pensacode",
+    "name": "PensaLab",
+    "group": "Tecnologia",
+    "version": "0.3.0",
+    "description": "Aplica pensament computacional a totes les matèries, amb o sense tecnologia.",
+    "prompt": "Crea un repte de pensament computacional sense pantalles per a Infantil de 5 anys.",
+    "file": "pensacode-v0.3.0.zip",
+    "sha256": "c75fd46b8a47286922989088ddf0f39a5b88fc65dbe6dafa8030f4f34e206857",
+    "previous_name": "PensaCode"
+  },
+  {
+    "slug": "programalab",
+    "name": "ProgramaLab",
+    "group": "Tecnologia",
+    "version": "0.3.0",
+    "description": "Crea activitats de programació per blocs i textual amb reptes, codi i depuració.",
+    "prompt": "Proposa un videojoc de Scratch per treballar les fraccions, amb proves i depuració.",
+    "file": "programalab-v0.3.0.zip",
+    "sha256": "da724d0481c14daefcf6174e58bb539a0ff3920099fc26b7796f9c353d9d3bd9"
+  },
+  {
+    "slug": "robolab",
+    "name": "RoboLab",
+    "group": "Tecnologia",
+    "version": "0.3.0",
+    "description": "Dissenya reptes de robòtica i enginyeria amb materials i dispositius verificats.",
+    "prompt": "Dissenya un sistema de reg intel·ligent amb micro:bit, amb guia de muntatge i proves.",
+    "file": "robolab-v0.3.0.zip",
+    "sha256": "cdadc4fa093400a9f4d0bef80b8f7c4a200001d01f40dc6f8f0492493f6beace"
+  },
+  {
+    "slug": "immersia",
+    "name": "ImmersLab",
+    "group": "Tecnologia",
+    "version": "0.3.0",
+    "description": "Dissenya experiències d’aprenentatge amb RV, RA i contingut 360 accessible.",
+    "prompt": "Dissenya una experiència de realitat augmentada sobre el sistema solar amb alternativa accessible.",
+    "file": "immersia-v0.3.0.zip",
+    "sha256": "fbf641631f4d8c1c04af6de45ad148159390f1027d82e0950b34075bef507dbf",
+    "previous_name": "ImmersIA"
+  },
+  {
+    "slug": "avalualab",
+    "name": "AvaluaLab",
+    "group": "Suport pedagògic",
+    "version": "0.3.0",
+    "description": "Dissenya rúbriques, llistes de verificació, escales, instruments d’autoavaluació i coavaluació amb evidències observables.",
+    "prompt": "Crea una rúbrica amb quatre nivells i evidències observables per a una activitat cooperativa.",
+    "file": "avalualab-v0.3.0.zip",
+    "sha256": "db558dbdc2c7d86f61121a83c77727e16afd7e279e916c6c7e94e4a306d135c8"
+  },
+  {
+    "slug": "inclouia",
+    "name": "InclouLab",
+    "group": "Suport pedagògic",
+    "version": "0.3.0",
+    "description": "Adapta activitats i materials amb DUA, lectura fàcil, SAAC i suports graduats, preservant objectius i participació.",
+    "prompt": "Adapta una activitat de taller amb lectura fàcil, suports visuals i alternatives de participació.",
+    "file": "inclouia-v0.3.0.zip",
+    "sha256": "fc95b195a23ae79d0c646a4e8b713bc0d5a2f376fe358cdb6d771831c6fb84f9",
+    "previous_name": "InclouIA"
+  },
+  {
+    "slug": "recursia",
+    "name": "RecursLab",
+    "group": "Suport pedagògic",
+    "version": "0.3.0",
+    "description": "Crea fitxes, guions, infografies, presentacions i recursos multimèdia didàctics, accessibles i reutilitzables.",
+    "prompt": "Prepara un kit imprimible amb targetes, instruccions i solucionari.",
+    "file": "recursia-v0.3.0.zip",
+    "sha256": "2e122fc784aff2e262f58a331b52dd42049bb4a5f79566a30aadf785ca0e99c8",
+    "previous_name": "RecursIA"
+  },
+  {
+    "slug": "escapelab",
+    "name": "EscapeLab",
+    "group": "Suport pedagògic",
+    "version": "0.3.0",
+    "description": "Dissenya escape rooms, breakouts i activitats gamificades amb reptes curriculars, pistes i solucions.",
+    "prompt": "Dissenya un breakout de matemàtiques de 45 minuts amb pistes graduades.",
+    "file": "escapelab-v0.3.0.zip",
+    "sha256": "d2815c5901a96695bef23702d4a119b2a0f2876aea34d943bc6cd05dcaf0244f"
+  },
+  {
+    "slug": "mentoria",
+    "name": "MentorLab",
+    "group": "Suport pedagògic",
+    "version": "0.3.0",
+    "description": "Revisa materials, activitats i programacions, amb retroalimentació constructiva i propostes prioritzades de millora.",
+    "prompt": "Revisa una situació d’aprenentatge i proposa tres millores prioritzades.",
+    "file": "mentoria-v0.3.0.zip",
+    "sha256": "d1114e26460c20d8bd147a1c78bfc95454e8561060e1648eda816bb8f09d3b86",
+    "previous_name": "MentorIA"
+  },
+  {
+    "slug": "simulalab",
+    "name": "SimulaLab",
+    "group": "Suport pedagògic",
+    "version": "0.3.0",
+    "description": "Dissenya models, simulacions interactives i laboratoris virtuals per explorar conceptes i contrastar hipòtesis.",
+    "prompt": "Dissenya una simulació de moviment amb variables manipulables i preguntes d’indagació.",
+    "file": "simulalab-v0.3.0.zip",
+    "sha256": "772ccf90a92343e1f5ee843d596519dc0eebd583724aa155afe11a7a8251eed8"
+  },
+  {
+    "slug": "steam-connect",
+    "name": "STEAMLab",
+    "group": "Integració",
+    "version": "0.3.0",
+    "description": "Integra matèries, pensament computacional, programació, robòtica i tecnologies immersives en projectes.",
+    "prompt": "Dissenya una ciutat intel·ligent sostenible integrant sensors, programació i realitat augmentada.",
+    "file": "steam-connect-v0.3.0.zip",
+    "sha256": "bf160b7a2af58ceb393e6d5713a67fc3245ef7f0238d0901bcbd868675ac5476",
+    "previous_name": "STEAM Connect"
+  },
+  {
+    "slug": "formalab",
+    "name": "FormaLab",
+    "group": "Integració",
+    "version": "0.3.0",
+    "description": "Dissenya itineraris formatius docents amb pràctica, transferència a l’aula i avaluació de l’aprenentatge professional.",
+    "prompt": "Dissenya una formació docent de 12 hores sobre programació i robòtica, amb transferència a l’aula.",
+    "file": "formalab-v0.3.0.zip",
+    "sha256": "1b5f6f6dfa087557812cedb79b7384c340f0a63b387fa5b709f98eae353c2caa"
+  },
+  {
+    "slug": "imatgelab",
+    "name": "ImatgeLab",
+    "group": "Multimèdia",
+    "version": "0.1.0",
+    "description": "Crea il·lustracions, seqüències visuals, cartells, còmics i infografies didàctiques.",
+    "prompt": "Crea quatre targetes visuals accessibles sobre el cicle de l’aigua per a 3r de Primària.",
+    "provider": "Canva",
+    "file": "imatgelab-v0.1.0.zip",
+    "sha256": "f04a4ca48e517dd3b7241505930af77be503056f699c9a99f0fc0859df452a4b"
+  },
+  {
+    "slug": "videolab",
+    "name": "VídeoLab",
+    "group": "Multimèdia",
+    "version": "0.1.0",
+    "description": "Dissenya vídeos educatius i prepara prompts verificats i enllaços de generació amb Video Generator.",
+    "prompt": "Planifica un vídeo animat de 30 segons sobre la depuració d’un algoritme per a Infantil.",
+    "provider": "Video Generator",
+    "file": "videolab-v0.1.0.zip",
+    "sha256": "3917ff63755abf4310007278b6b6be812643ea3a1955b15a3a66b47fb6a170fa"
+  },
+  {
+    "slug": "presentalab",
+    "name": "PresentaLab",
+    "group": "Multimèdia",
+    "version": "0.1.0",
+    "description": "Dissenya presentacions educatives i formatives editables, amb guió docent i accessibilitat.",
+    "prompt": "Crea una presentació de huit diapositives per explicar les fraccions a 1r d’ESO.",
+    "provider": "Canva",
+    "file": "presentalab-v0.1.0.zip",
+    "sha256": "3614c80b8d9cee8c4b5037e5634ca3c8b3714ff3c45fe8da6d3ea878deadb92d"
+  },
+  {
+    "slug": "audiolab",
+    "name": "ÀudioLab",
+    "group": "Multimèdia",
+    "version": "0.1.0",
+    "description": "Crea narracions, audiocontes, dictats, diàlegs, audioguies i guions de pòdcast accessibles.",
+    "prompt": "Prepara una narració breu i accessible en valencià sobre com elaborar una xapa.",
+    "provider": "ElevenLabs",
+    "file": "audiolab-v0.1.0.zip",
+    "sha256": "e55aabbc0c9e224ab89062f2bab5eb894ff37cfbce63df7622707c7abc94907b"
+  },
+  {
+    "slug": "musicalab",
+    "name": "MúsicaLab",
+    "group": "Multimèdia",
+    "version": "0.1.0",
+    "description": "Crea cançons originals, raps, melodies mnemotècniques i bandes sonores amb intenció didàctica.",
+    "prompt": "Crea una cançó original en valencià per recordar els planetes del sistema solar.",
+    "provider": "Suno",
+    "file": "musicalab-v0.1.0.zip",
+    "sha256": "db0ec5510c7e3ed95ab8cc1b70c7c386830c2285d7a5c1f665d7b6fa89d2ad8d"
+  },
+  {
+    "slug": "edulab-hub",
+    "name": "EduLab Hub",
+    "group": "Coordinació",
+    "version": "0.2.0",
+    "description": "Coordina les 21 especialitats pedagògiques i multimèdia d’EduLab IA amb EduLab Context v1.1 i validació docent.",
+    "prompt": "Coordina els especialistes necessaris per dissenyar una situació d’aprenentatge inclusiva amb avaluació i materials.",
+    "file": "edulab-hub-v0.2.0.zip",
+    "sha256": "b15375e89a28c48d750cc2a9e95e04f1d45286374bd831f080bc5f84019e8ff6"
+  }
+]

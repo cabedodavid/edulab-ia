@@ -1,0 +1,181 @@
+{
+  "schema_version": "1.0",
+  "project_id": "ELC-ciutat-001",
+  "revision": 1,
+  "base_revision": null,
+  "language": "ca-valencia",
+  "mode": "guided",
+  "project_status": "draft",
+  "context": {
+    "title": "Ciutat intel·ligent sostenible",
+    "stage": "ESO",
+    "level": "2n",
+    "subjects": [
+      "Tecnologia",
+      "Matemàtiques"
+    ],
+    "territory": "Comunitat Valenciana",
+    "school_year": null,
+    "duration": "12 sessions",
+    "group_description": "Grup heterogeni; suports visuals i manipulatius",
+    "prior_knowledge": null,
+    "methods": [
+      "ABP",
+      "cooperació"
+    ],
+    "resources": [
+      "micro:bit",
+      "sensors"
+    ],
+    "accessibility_needs": [
+      "Instruccions visuals",
+      "Alternativa sense visor"
+    ],
+    "constraints": [
+      "Verificar disponibilitat i models dels dispositius"
+    ],
+    "final_product": "Maqueta funcional"
+  },
+  "controls": {
+    "curriculum": {
+      "enabled": true,
+      "status": "pending",
+      "note": null,
+      "evidence_ids": []
+    },
+    "accessibility": {
+      "enabled": true,
+      "status": "pending",
+      "note": null,
+      "evidence_ids": []
+    },
+    "assessment": {
+      "enabled": true,
+      "status": "pending",
+      "note": null,
+      "evidence_ids": []
+    },
+    "coherence": {
+      "enabled": true,
+      "status": "pending",
+      "note": null,
+      "evidence_ids": []
+    },
+    "traceability": {
+      "enabled": true,
+      "status": "pending",
+      "note": null,
+      "evidence_ids": []
+    },
+    "teacher_validation": {
+      "enabled": true,
+      "status": "pending",
+      "note": null,
+      "evidence_ids": []
+    }
+  },
+  "objectives": [
+    {
+      "id": "OBJ-01",
+      "description": "Dissenyar i justificar un sistema de reg automatitzat",
+      "owner": "steam-connect",
+      "status": "proposed"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "CRI-01",
+      "description": "Justifica el control amb dades i proves (proposta pedagògica, no criteri oficial)",
+      "owner": "steam-connect",
+      "status": "pending",
+      "official_code": null,
+      "source_ids": [],
+      "objective_ids": [
+        "OBJ-01"
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "ACT-01",
+      "description": "Dissenyar un algoritme de control del reg",
+      "owner": "steam-connect",
+      "status": "proposed",
+      "objective_ids": [
+        "OBJ-01"
+      ],
+      "criterion_ids": [
+        "CRI-01"
+      ],
+      "duration": "2 sessions",
+      "resource_ids": []
+    }
+  ],
+  "evidence": [
+    {
+      "id": "EVI-01",
+      "description": "Algoritme amb proves de casos límit",
+      "owner": "steam-connect",
+      "status": "proposed",
+      "activity_ids": [
+        "ACT-01"
+      ],
+      "criterion_ids": [
+        "CRI-01"
+      ]
+    }
+  ],
+  "instruments": [],
+  "resources": [],
+  "sources": [],
+  "decisions": [],
+  "tasks": [
+    {
+      "id": "TAS-01",
+      "target": "pensacode",
+      "reason": "Concretar descomposició i algoritme",
+      "input_ids": [
+        "OBJ-01",
+        "ACT-01",
+        "EVI-01"
+      ],
+      "expected_output": "Activitat i casos de prova",
+      "depends_on": [],
+      "status": "proposed"
+    },
+    {
+      "id": "TAS-02",
+      "target": "avalualab",
+      "reason": "Alinear instrument amb evidències",
+      "input_ids": [
+        "CRI-01",
+        "EVI-01"
+      ],
+      "expected_output": "Rúbrica analítica",
+      "depends_on": [
+        "TAS-01"
+      ],
+      "status": "proposed"
+    }
+  ],
+  "conflicts": [],
+  "pending": [
+    "Verificar criteris oficials del curs",
+    "Confirmar models dels dispositius"
+  ],
+  "change_log": [
+    {
+      "revision": 1,
+      "owner": "steam-connect",
+      "summary": "Inicialització del projecte",
+      "changed_ids": [
+        "OBJ-01",
+        "CRI-01",
+        "ACT-01",
+        "EVI-01",
+        "TAS-01",
+        "TAS-02"
+      ]
+    }
+  ]
+}

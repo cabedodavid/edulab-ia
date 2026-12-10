@@ -1,0 +1,1125 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:edulab:context:1.0",
+  "title": "EduLab Context v1.0",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "project_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "revision": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "base_revision": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 1
+    },
+    "language": {
+      "type": "string",
+      "minLength": 1
+    },
+    "mode": {
+      "enum": [
+        "manual",
+        "guided",
+        "automatic"
+      ]
+    },
+    "project_status": {
+      "enum": [
+        "draft",
+        "in_progress",
+        "pending_review",
+        "teacher_approved"
+      ]
+    },
+    "context": {
+      "type": "object",
+      "properties": {
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "stage": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "level": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "subjects": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "territory": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "school_year": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "duration": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "group_description": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "prior_knowledge": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "methods": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "resources": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "accessibility_needs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "constraints": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "final_product": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "title",
+        "stage",
+        "level",
+        "subjects",
+        "territory",
+        "school_year",
+        "duration",
+        "group_description",
+        "prior_knowledge",
+        "methods",
+        "resources",
+        "accessibility_needs",
+        "constraints",
+        "final_product"
+      ],
+      "additionalProperties": false
+    },
+    "controls": {
+      "type": "object",
+      "properties": {
+        "curriculum": {
+          "type": "object",
+          "properties": {
+            "enabled": {
+              "type": "boolean"
+            },
+            "status": {
+              "enum": [
+                "passed",
+                "pending",
+                "not_applicable",
+                "issue"
+              ]
+            },
+            "note": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "evidence_ids": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          },
+          "required": [
+            "enabled",
+            "status",
+            "note",
+            "evidence_ids"
+          ],
+          "additionalProperties": false
+        },
+        "accessibility": {
+          "type": "object",
+          "properties": {
+            "enabled": {
+              "type": "boolean"
+            },
+            "status": {
+              "enum": [
+                "passed",
+                "pending",
+                "not_applicable",
+                "issue"
+              ]
+            },
+            "note": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "evidence_ids": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          },
+          "required": [
+            "enabled",
+            "status",
+            "note",
+            "evidence_ids"
+          ],
+          "additionalProperties": false
+        },
+        "assessment": {
+          "type": "object",
+          "properties": {
+            "enabled": {
+              "type": "boolean"
+            },
+            "status": {
+              "enum": [
+                "passed",
+                "pending",
+                "not_applicable",
+                "issue"
+              ]
+            },
+            "note": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "evidence_ids": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          },
+          "required": [
+            "enabled",
+            "status",
+            "note",
+            "evidence_ids"
+          ],
+          "additionalProperties": false
+        },
+        "coherence": {
+          "type": "object",
+          "properties": {
+            "enabled": {
+              "type": "boolean"
+            },
+            "status": {
+              "enum": [
+                "passed",
+                "pending",
+                "not_applicable",
+                "issue"
+              ]
+            },
+            "note": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "evidence_ids": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          },
+          "required": [
+            "enabled",
+            "status",
+            "note",
+            "evidence_ids"
+          ],
+          "additionalProperties": false
+        },
+        "traceability": {
+          "type": "object",
+          "properties": {
+            "enabled": {
+              "type": "boolean"
+            },
+            "status": {
+              "enum": [
+                "passed",
+                "pending",
+                "not_applicable",
+                "issue"
+              ]
+            },
+            "note": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "evidence_ids": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          },
+          "required": [
+            "enabled",
+            "status",
+            "note",
+            "evidence_ids"
+          ],
+          "additionalProperties": false
+        },
+        "teacher_validation": {
+          "type": "object",
+          "properties": {
+            "enabled": {
+              "type": "boolean"
+            },
+            "status": {
+              "enum": [
+                "passed",
+                "pending",
+                "not_applicable",
+                "issue"
+              ]
+            },
+            "note": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "evidence_ids": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          },
+          "required": [
+            "enabled",
+            "status",
+            "note",
+            "evidence_ids"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "curriculum",
+        "accessibility",
+        "assessment",
+        "coherence",
+        "traceability",
+        "teacher_validation"
+      ],
+      "additionalProperties": false
+    },
+    "objectives": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "description": {
+            "type": "string",
+            "minLength": 1
+          },
+          "owner": {
+            "enum": [
+              "aulalab",
+              "situaccio",
+              "curriculum-360",
+              "aula-a-aula",
+              "pensacode",
+              "programalab",
+              "robolab",
+              "immersia",
+              "steam-connect",
+              "avalualab",
+              "inclouia",
+              "recursia",
+              "escapelab",
+              "mentoria",
+              "simulalab",
+              "formalab",
+              "edulab-hub",
+              "teacher"
+            ]
+          },
+          "status": {
+            "enum": [
+              "draft",
+              "verified",
+              "pending",
+              "proposed",
+              "approved",
+              "rejected"
+            ]
+          }
+        },
+        "required": [
+          "id",
+          "description",
+          "owner",
+          "status"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "criteria": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "description": {
+            "type": "string",
+            "minLength": 1
+          },
+          "owner": {
+            "enum": [
+              "aulalab",
+              "situaccio",
+              "curriculum-360",
+              "aula-a-aula",
+              "pensacode",
+              "programalab",
+              "robolab",
+              "immersia",
+              "steam-connect",
+              "avalualab",
+              "inclouia",
+              "recursia",
+              "escapelab",
+              "mentoria",
+              "simulalab",
+              "formalab",
+              "edulab-hub",
+              "teacher"
+            ]
+          },
+          "status": {
+            "enum": [
+              "draft",
+              "verified",
+              "pending",
+              "proposed",
+              "approved",
+              "rejected"
+            ]
+          },
+          "official_code": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "source_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "objective_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        "required": [
+          "id",
+          "description",
+          "owner",
+          "status",
+          "official_code",
+          "source_ids",
+          "objective_ids"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "activities": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "description": {
+            "type": "string",
+            "minLength": 1
+          },
+          "owner": {
+            "enum": [
+              "aulalab",
+              "situaccio",
+              "curriculum-360",
+              "aula-a-aula",
+              "pensacode",
+              "programalab",
+              "robolab",
+              "immersia",
+              "steam-connect",
+              "avalualab",
+              "inclouia",
+              "recursia",
+              "escapelab",
+              "mentoria",
+              "simulalab",
+              "formalab",
+              "edulab-hub",
+              "teacher"
+            ]
+          },
+          "status": {
+            "enum": [
+              "draft",
+              "verified",
+              "pending",
+              "proposed",
+              "approved",
+              "rejected"
+            ]
+          },
+          "objective_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "criterion_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "duration": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "resource_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        "required": [
+          "id",
+          "description",
+          "owner",
+          "status",
+          "objective_ids",
+          "criterion_ids",
+          "duration",
+          "resource_ids"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "description": {
+            "type": "string",
+            "minLength": 1
+          },
+          "owner": {
+            "enum": [
+              "aulalab",
+              "situaccio",
+              "curriculum-360",
+              "aula-a-aula",
+              "pensacode",
+              "programalab",
+              "robolab",
+              "immersia",
+              "steam-connect",
+              "avalualab",
+              "inclouia",
+              "recursia",
+              "escapelab",
+              "mentoria",
+              "simulalab",
+              "formalab",
+              "edulab-hub",
+              "teacher"
+            ]
+          },
+          "status": {
+            "enum": [
+              "draft",
+              "verified",
+              "pending",
+              "proposed",
+              "approved",
+              "rejected"
+            ]
+          },
+          "activity_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "criterion_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        "required": [
+          "id",
+          "description",
+          "owner",
+          "status",
+          "activity_ids",
+          "criterion_ids"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "instruments": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "description": {
+            "type": "string",
+            "minLength": 1
+          },
+          "owner": {
+            "enum": [
+              "aulalab",
+              "situaccio",
+              "curriculum-360",
+              "aula-a-aula",
+              "pensacode",
+              "programalab",
+              "robolab",
+              "immersia",
+              "steam-connect",
+              "avalualab",
+              "inclouia",
+              "recursia",
+              "escapelab",
+              "mentoria",
+              "simulalab",
+              "formalab",
+              "edulab-hub",
+              "teacher"
+            ]
+          },
+          "status": {
+            "enum": [
+              "draft",
+              "verified",
+              "pending",
+              "proposed",
+              "approved",
+              "rejected"
+            ]
+          },
+          "evidence_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "criterion_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "resource_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        "required": [
+          "id",
+          "description",
+          "owner",
+          "status",
+          "evidence_ids",
+          "criterion_ids",
+          "resource_ids"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "resources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "description": {
+            "type": "string",
+            "minLength": 1
+          },
+          "owner": {
+            "enum": [
+              "aulalab",
+              "situaccio",
+              "curriculum-360",
+              "aula-a-aula",
+              "pensacode",
+              "programalab",
+              "robolab",
+              "immersia",
+              "steam-connect",
+              "avalualab",
+              "inclouia",
+              "recursia",
+              "escapelab",
+              "mentoria",
+              "simulalab",
+              "formalab",
+              "edulab-hub",
+              "teacher"
+            ]
+          },
+          "status": {
+            "enum": [
+              "draft",
+              "verified",
+              "pending",
+              "proposed",
+              "approved",
+              "rejected"
+            ]
+          },
+          "location": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "attribution": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "required": [
+          "id",
+          "description",
+          "owner",
+          "status",
+          "location",
+          "attribution"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "url": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "locator": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "checked_on": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "status": {
+            "enum": [
+              "verified",
+              "pending",
+              "provided"
+            ]
+          }
+        },
+        "required": [
+          "id",
+          "title",
+          "url",
+          "locator",
+          "checked_on",
+          "status"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "decisions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "description": {
+            "type": "string",
+            "minLength": 1
+          },
+          "status": {
+            "enum": [
+              "proposed",
+              "teacher_approved",
+              "rejected"
+            ]
+          },
+          "owner": {
+            "enum": [
+              "aulalab",
+              "situaccio",
+              "curriculum-360",
+              "aula-a-aula",
+              "pensacode",
+              "programalab",
+              "robolab",
+              "immersia",
+              "steam-connect",
+              "avalualab",
+              "inclouia",
+              "recursia",
+              "escapelab",
+              "mentoria",
+              "simulalab",
+              "formalab",
+              "edulab-hub",
+              "teacher"
+            ]
+          }
+        },
+        "required": [
+          "id",
+          "description",
+          "status",
+          "owner"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "tasks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "target": {
+            "enum": [
+              "aulalab",
+              "situaccio",
+              "curriculum-360",
+              "aula-a-aula",
+              "pensacode",
+              "programalab",
+              "robolab",
+              "immersia",
+              "steam-connect",
+              "avalualab",
+              "inclouia",
+              "recursia",
+              "escapelab",
+              "mentoria",
+              "simulalab",
+              "formalab",
+              "edulab-hub"
+            ]
+          },
+          "reason": {
+            "type": "string",
+            "minLength": 1
+          },
+          "input_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "expected_output": {
+            "type": "string",
+            "minLength": 1
+          },
+          "depends_on": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "status": {
+            "enum": [
+              "proposed",
+              "authorized",
+              "in_progress",
+              "completed",
+              "blocked",
+              "skipped"
+            ]
+          }
+        },
+        "required": [
+          "id",
+          "target",
+          "reason",
+          "input_ids",
+          "expected_output",
+          "depends_on",
+          "status"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "conflicts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "description": {
+            "type": "string",
+            "minLength": 1
+          },
+          "related_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "status": {
+            "enum": [
+              "open",
+              "resolved"
+            ]
+          },
+          "resolution": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "required": [
+          "id",
+          "description",
+          "related_ids",
+          "status",
+          "resolution"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "pending": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "change_log": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "revision": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "owner": {
+            "enum": [
+              "aulalab",
+              "situaccio",
+              "curriculum-360",
+              "aula-a-aula",
+              "pensacode",
+              "programalab",
+              "robolab",
+              "immersia",
+              "steam-connect",
+              "avalualab",
+              "inclouia",
+              "recursia",
+              "escapelab",
+              "mentoria",
+              "simulalab",
+              "formalab",
+              "edulab-hub",
+              "teacher"
+            ]
+          },
+          "summary": {
+            "type": "string",
+            "minLength": 1
+          },
+          "changed_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        "required": [
+          "revision",
+          "owner",
+          "summary",
+          "changed_ids"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "schema_version",
+    "project_id",
+    "revision",
+    "base_revision",
+    "language",
+    "mode",
+    "project_status",
+    "context",
+    "controls",
+    "objectives",
+    "criteria",
+    "activities",
+    "evidence",
+    "instruments",
+    "resources",
+    "sources",
+    "decisions",
+    "tasks",
+    "conflicts",
+    "pending",
+    "change_log"
+  ],
+  "additionalProperties": false
+}

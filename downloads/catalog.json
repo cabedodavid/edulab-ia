@@ -17,8 +17,7 @@
     "description": "Dissenya situacions d’aprenentatge contextualitzades amb avaluació competencial.",
     "prompt": "Dissenya una situació d’aprenentatge sobre el consum responsable d’aigua.",
     "file": "situaccio-v0.3.0.zip",
-    "sha256": "b3e9a5ed48bca24cbf258e63a0f5c0c77a46a52319fe3274f29e1035d195179b",
-    "previous_name": "SituAcció"
+    "sha256": "b3e9a5ed48bca24cbf258e63a0f5c0c77a46a52319fe3274f29e1035d195179b"
   },
   {
     "slug": "curriculum-360",
@@ -28,8 +27,7 @@
     "description": "Elabora programacions generals de matèria, àmbit o mòdul amb traçabilitat curricular.",
     "prompt": "Prepara una programació anual de Tecnologia i Digitalització amb referències curriculars verificades.",
     "file": "curriculum-360-v0.3.0.zip",
-    "sha256": "fba56d477cb46175abd1e4d8efb2962875cf3420fc0da08fb810900c72eaaad7",
-    "previous_name": "Currículum 360"
+    "sha256": "fba56d477cb46175abd1e4d8efb2962875cf3420fc0da08fb810900c72eaaad7"
   },
   {
     "slug": "aula-a-aula",
@@ -39,8 +37,7 @@
     "description": "Converteix programacions i objectius en seqüències i sessions adaptades al grup.",
     "prompt": "Concreta la primera situació d’aprenentatge en sis sessions amb evidències.",
     "file": "aula-a-aula-v0.3.0.zip",
-    "sha256": "3a3cef2f9ee48f1967c485bb06f74fff3c20e04b016fb918e358da6cd2669439",
-    "previous_name": "Aula a Aula"
+    "sha256": "3a3cef2f9ee48f1967c485bb06f74fff3c20e04b016fb918e358da6cd2669439"
   },
   {
     "slug": "pensacode",
@@ -50,8 +47,7 @@
     "description": "Aplica pensament computacional a totes les matèries, amb o sense tecnologia.",
     "prompt": "Crea un repte de pensament computacional sense pantalles per a Infantil de 5 anys.",
     "file": "pensacode-v0.3.0.zip",
-    "sha256": "c75fd46b8a47286922989088ddf0f39a5b88fc65dbe6dafa8030f4f34e206857",
-    "previous_name": "PensaCode"
+    "sha256": "c75fd46b8a47286922989088ddf0f39a5b88fc65dbe6dafa8030f4f34e206857"
   },
   {
     "slug": "programalab",
@@ -81,8 +77,7 @@
     "description": "Dissenya experiències d’aprenentatge amb RV, RA i contingut 360 accessible.",
     "prompt": "Dissenya una experiència de realitat augmentada sobre el sistema solar amb alternativa accessible.",
     "file": "immersia-v0.3.0.zip",
-    "sha256": "fbf641631f4d8c1c04af6de45ad148159390f1027d82e0950b34075bef507dbf",
-    "previous_name": "ImmersIA"
+    "sha256": "fbf641631f4d8c1c04af6de45ad148159390f1027d82e0950b34075bef507dbf"
   },
   {
     "slug": "avalualab",
@@ -102,8 +97,7 @@
     "description": "Adapta activitats i materials amb DUA, lectura fàcil, SAAC i suports graduats, preservant objectius i participació.",
     "prompt": "Adapta una activitat de taller amb lectura fàcil, suports visuals i alternatives de participació.",
     "file": "inclouia-v0.3.0.zip",
-    "sha256": "fc95b195a23ae79d0c646a4e8b713bc0d5a2f376fe358cdb6d771831c6fb84f9",
-    "previous_name": "InclouIA"
+    "sha256": "fc95b195a23ae79d0c646a4e8b713bc0d5a2f376fe358cdb6d771831c6fb84f9"
   },
   {
     "slug": "recursia",
@@ -113,8 +107,7 @@
     "description": "Crea fitxes, guions, infografies, presentacions i recursos multimèdia didàctics, accessibles i reutilitzables.",
     "prompt": "Prepara un kit imprimible amb targetes, instruccions i solucionari.",
     "file": "recursia-v0.3.0.zip",
-    "sha256": "2e122fc784aff2e262f58a331b52dd42049bb4a5f79566a30aadf785ca0e99c8",
-    "previous_name": "RecursIA"
+    "sha256": "2e122fc784aff2e262f58a331b52dd42049bb4a5f79566a30aadf785ca0e99c8"
   },
   {
     "slug": "escapelab",
@@ -134,8 +127,7 @@
     "description": "Revisa materials, activitats i programacions, amb retroalimentació constructiva i propostes prioritzades de millora.",
     "prompt": "Revisa una situació d’aprenentatge i proposa tres millores prioritzades.",
     "file": "mentoria-v0.3.0.zip",
-    "sha256": "d1114e26460c20d8bd147a1c78bfc95454e8561060e1648eda816bb8f09d3b86",
-    "previous_name": "MentorIA"
+    "sha256": "d1114e26460c20d8bd147a1c78bfc95454e8561060e1648eda816bb8f09d3b86"
   },
   {
     "slug": "simulalab",
@@ -155,8 +147,7 @@
     "description": "Integra matèries, pensament computacional, programació, robòtica i tecnologies immersives en projectes.",
     "prompt": "Dissenya una ciutat intel·ligent sostenible integrant sensors, programació i realitat augmentada.",
     "file": "steam-connect-v0.3.0.zip",
-    "sha256": "bf160b7a2af58ceb393e6d5713a67fc3245ef7f0238d0901bcbd868675ac5476",
-    "previous_name": "STEAM Connect"
+    "sha256": "bf160b7a2af58ceb393e6d5713a67fc3245ef7f0238d0901bcbd868675ac5476"
   },
   {
     "slug": "formalab",

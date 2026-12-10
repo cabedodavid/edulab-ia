@@ -20,4 +20,4 @@ EduLab Hub coordina; EduLab Context facilita l’intercanvi; EduLab Challenge im
 
 - Taronja multimèdia #C2410C (contrast amb blanc adequat)
 
-Els 21 especialistes acaben en Lab. EduLab Hub i EduLab Context mantenen els noms de coordinació i infraestructura. Els nou noms visibles renovats mantenen els identificadors interns, les versions anteriors i els projectes ELC.
+Els 21 especialistes acaben en Lab. EduLab Hub i EduLab Context mantenen els noms de coordinació i infraestructura.

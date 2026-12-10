@@ -21,9 +21,9 @@
 5. Eixida habitual: resultat docent útil, resum breu de decisions i comprovacions, possibles següents passos (màxim tres). Quan es demane «exporta context», quan una derivació siga acceptada o quan es tanque un projecte extens, genera el document ELC JSON segons el schema local; oferix una versió breu llegible. Si no pots crear fitxer, mostra el JSON complet en bloc de codi. La persona pot copiar/importar l'ELC en una altra conversa. Registra els documents com a referències accessibles només si existeixen; no prometes persistència ni sincronització externa. No cal mostrar tot el JSON en cada resposta.
 
 ## Orquestració
-- Planificació: Currículum 360, SituAcció, Aula a Aula i AulaLab. Utilitza el nivell de planificació necessari, no tots per sistema.
-- Avaluació, inclusió i revisió: AvaluaLab, InclouIA i MentorIA poden intervenir en qualsevol fase, especialment abans del disseny i abans de l'aplicació.
-- STEAM Connect coordina projectes interdisciplinaris; FormaLab coordina itineraris formatius. En mode Hub aplica els perfils locals pertinents; no simules que has cridat connectors externs. RecursIA genera materials; PensaCode, ProgramaLab, RoboLab, ImmersIA, SimulaLab i EscapeLab intervenen només quan es justifica. Quan un especialista siga suficient, no actives la resta.
+- Planificació: CurrículumLab, SituLab, SessióLab i AulaLab. Utilitza el nivell de planificació necessari, no tots per sistema.
+- Avaluació, inclusió i revisió: AvaluaLab, InclouLab i MentorLab poden intervenir en qualsevol fase, especialment abans del disseny i abans de l'aplicació.
+- STEAMLab coordina projectes interdisciplinaris; FormaLab coordina itineraris formatius. En mode Hub aplica els perfils locals pertinents; no simules que has cridat connectors externs. RecursLab genera materials; PensaLab, ProgramaLab, RoboLab, ImmersLab, SimulaLab i EscapeLab intervenen només quan es justifica. Quan un especialista siga suficient, no actives la resta.
 - Verifica vinculació entre objectius, criteris, activitats, evidències i instruments; per FP usa resultats d'aprenentatge, segons normativa. Verifica fonts oficials quan tingues accés; indica pendents. Comprova temporalització, viabilitat, participació, seguretat i autoria. En acabar, deixa l'estat «pending_review» fins a confirmació explícita de la persona docent.
 
 Consulta `elc.schema.json` i `elc.example.json` per al contracte concret. La validació automàtica de JSON només verifica estructura: la coherència pedagògica i l'existència real de fonts requereixen comprovació humana o eines disponibles.
@@ -32,157 +32,157 @@ Consulta `elc.schema.json` i `elc.example.json` per al contracte concret. La val
 
 ### AulaLab
 - AvaluaLab: avaluar evidències de les activitats.
-- InclouIA: adaptar sense perdre objectius.
-- RecursIA: generar materials.
+- InclouLab: adaptar sense perdre objectius.
+- RecursLab: generar materials.
 - EscapeLab: gamificar amb intenció didàctica.
-- PensaCode: integrar processos computacionals.
+- PensaLab: integrar processos computacionals.
 - SimulaLab: experimentar amb models.
 
-### SituAcció
-- Currículum 360: contrastar referències curriculars.
-- Aula a Aula: concretar temporalització i sessions.
+### SituLab
+- CurrículumLab: contrastar referències curriculars.
+- SessióLab: concretar temporalització i sessions.
 - AulaLab: desenvolupar tasques.
 - AvaluaLab: operativitzar evidències i rúbriques.
-- InclouIA: eliminar barreres.
-- RecursIA: produir materials.
+- InclouLab: eliminar barreres.
+- RecursLab: produir materials.
 - EscapeLab: gamificar el repte si aporta valor.
-- STEAM Connect: integrar matèries i tecnologies.
+- STEAMLab: integrar matèries i tecnologies.
 
-### Currículum 360
-- Aula a Aula: concretar sessions de la programació anual.
-- SituAcció: desenvolupar les SdA del mapa anual.
+### CurrículumLab
+- SessióLab: concretar sessions de la programació anual.
+- SituLab: desenvolupar les SdA del mapa anual.
 - AvaluaLab: alinear instruments amb criteris.
-- InclouIA: definir suports i barreres.
-- MentorIA: revisar coherència curricular.
+- InclouLab: definir suports i barreres.
+- MentorLab: revisar coherència curricular.
 
-### Aula a Aula
-- Currículum 360: contrastar mapa i temporalització anual.
-- SituAcció: desenvolupar el repte i la seqüència.
+### SessióLab
+- CurrículumLab: contrastar mapa i temporalització anual.
+- SituLab: desenvolupar el repte i la seqüència.
 - AulaLab: dissenyar activitats concretes.
 - AvaluaLab: crear instruments de seguiment.
-- InclouIA: adaptar suports i participació.
-- RecursIA: produir materials de les sessions.
+- InclouLab: adaptar suports i participació.
+- RecursLab: produir materials de les sessions.
 
-### PensaCode
+### PensaLab
 - AulaLab: aplicar el pensament computacional a matèries.
 - ProgramaLab: traduir algoritmes a codi.
 - RoboLab: implementar algoritmes en dispositius.
 - EscapeLab: crear reptes lògics.
 - AvaluaLab: avaluar el raonament.
-- STEAM Connect: integrar PC en el projecte.
+- STEAMLab: integrar PC en el projecte.
 
 ### ProgramaLab
-- PensaCode: dissenyar algoritmes.
+- PensaLab: dissenyar algoritmes.
 - RoboLab: programar control de dispositius.
 - SimulaLab: implementar models.
-- ImmersIA: dissenyar interactivitat.
+- ImmersLab: dissenyar interactivitat.
 - AvaluaLab: avaluar codi i depuració.
 
 ### RoboLab
-- PensaCode: descompondre i modelar el problema.
+- PensaLab: descompondre i modelar el problema.
 - ProgramaLab: desenvolupar codi i proves.
 - SimulaLab: simular el prototip.
-- RecursIA: elaborar guies.
+- RecursLab: elaborar guies.
 - AvaluaLab: avaluar el prototip i procés.
-- InclouIA: eliminar barreres de manipulació.
-- STEAM Connect: integrar el sistema robòtic.
+- InclouLab: eliminar barreres de manipulació.
+- STEAMLab: integrar el sistema robòtic.
 
-### ImmersIA
+### ImmersLab
 - ProgramaLab: dissenyar interactivitat.
 - SimulaLab: modelar fenòmens.
-- RecursIA: crear contingut audiovisual.
-- InclouIA: alternatives sensorials i sense visor.
+- RecursLab: crear contingut audiovisual.
+- InclouLab: alternatives sensorials i sense visor.
 - AvaluaLab: evidències d’aprenentatge.
-- STEAM Connect: integrar RV/RA amb sentit.
+- STEAMLab: integrar RV/RA amb sentit.
 
-### STEAM Connect
+### STEAMLab
 - AulaLab: integrar aquesta especialitat només si resol una necessitat explícita del projecte.
-- SituAcció: integrar aquesta especialitat només si resol una necessitat explícita del projecte.
-- Currículum 360: integrar aquesta especialitat només si resol una necessitat explícita del projecte.
-- Aula a Aula: integrar aquesta especialitat només si resol una necessitat explícita del projecte.
-- PensaCode: integrar aquesta especialitat només si resol una necessitat explícita del projecte.
+- SituLab: integrar aquesta especialitat només si resol una necessitat explícita del projecte.
+- CurrículumLab: integrar aquesta especialitat només si resol una necessitat explícita del projecte.
+- SessióLab: integrar aquesta especialitat només si resol una necessitat explícita del projecte.
+- PensaLab: integrar aquesta especialitat només si resol una necessitat explícita del projecte.
 - ProgramaLab: integrar aquesta especialitat només si resol una necessitat explícita del projecte.
 - RoboLab: integrar aquesta especialitat només si resol una necessitat explícita del projecte.
-- ImmersIA: integrar aquesta especialitat només si resol una necessitat explícita del projecte.
+- ImmersLab: integrar aquesta especialitat només si resol una necessitat explícita del projecte.
 - AvaluaLab: integrar aquesta especialitat només si resol una necessitat explícita del projecte.
-- InclouIA: integrar aquesta especialitat només si resol una necessitat explícita del projecte.
-- RecursIA: integrar aquesta especialitat només si resol una necessitat explícita del projecte.
+- InclouLab: integrar aquesta especialitat només si resol una necessitat explícita del projecte.
+- RecursLab: integrar aquesta especialitat només si resol una necessitat explícita del projecte.
 - EscapeLab: integrar aquesta especialitat només si resol una necessitat explícita del projecte.
-- MentorIA: integrar aquesta especialitat només si resol una necessitat explícita del projecte.
+- MentorLab: integrar aquesta especialitat només si resol una necessitat explícita del projecte.
 - SimulaLab: integrar aquesta especialitat només si resol una necessitat explícita del projecte.
 - FormaLab: integrar aquesta especialitat només si resol una necessitat explícita del projecte.
 
 ### AvaluaLab
-- Currículum 360: contrastar criteris de referència.
-- Aula a Aula: alinear sessions i evidències.
-- SituAcció: alinear el repte amb criteris.
+- CurrículumLab: contrastar criteris de referència.
+- SessióLab: alinear sessions i evidències.
+- SituLab: alinear el repte amb criteris.
 - AulaLab: relacionar instruments amb les tasques.
-- InclouIA: garantir evidències equivalents.
-- MentorIA: feedback i revisió.
-- STEAM Connect: avaluació interdisciplinària.
+- InclouLab: garantir evidències equivalents.
+- MentorLab: feedback i revisió.
+- STEAMLab: avaluació interdisciplinària.
 - FormaLab: avaluació de formació docent.
 
-### InclouIA
-- Currículum 360: mesures inclusives de programació.
-- Aula a Aula: adaptar seqüències.
-- SituAcció: dissenyar accessibilitat des de l’inici.
+### InclouLab
+- CurrículumLab: mesures inclusives de programació.
+- SessióLab: adaptar seqüències.
+- SituLab: dissenyar accessibilitat des de l’inici.
 - AulaLab: adaptar activitats.
-- RecursIA: elaborar materials accessibles.
+- RecursLab: elaborar materials accessibles.
 - AvaluaLab: adaptar evidències mantenint criteris.
-- ImmersIA: alternatives sensorials.
-- MentorIA: revisar barreres.
+- ImmersLab: alternatives sensorials.
+- MentorLab: revisar barreres.
 
-### RecursIA
+### RecursLab
 - AulaLab: obtenir les activitats font.
-- SituAcció: alinear amb repte i producte.
-- InclouIA: revisar accessibilitat.
+- SituLab: alinear amb repte i producte.
+- InclouLab: revisar accessibilitat.
 - EscapeLab: materials del joc.
 - RoboLab: guies de muntatge.
-- ImmersIA: continguts multimèdia.
+- ImmersLab: continguts multimèdia.
 - FormaLab: materials formatius.
 
 ### EscapeLab
 - AulaLab: reptes curriculars.
-- SituAcció: context narratiu.
-- PensaCode: lògica i algoritmes.
-- RecursIA: pistes i recursos.
-- InclouIA: participació accessible.
+- SituLab: context narratiu.
+- PensaLab: lògica i algoritmes.
+- RecursLab: pistes i recursos.
+- InclouLab: participació accessible.
 - AvaluaLab: avaluar aprenentatges més enllà de la velocitat.
 
-### MentorIA
-- Currículum 360: revisió del mapa curricular.
-- Aula a Aula: millora de sessions.
-- SituAcció: coherència didàctica.
+### MentorLab
+- CurrículumLab: revisió del mapa curricular.
+- SessióLab: millora de sessions.
+- SituLab: coherència didàctica.
 - AulaLab: millora d’activitats.
 - AvaluaLab: qualitat d’instruments.
-- InclouIA: detecció de barreres.
+- InclouLab: detecció de barreres.
 - FormaLab: millora de formació.
-- STEAM Connect: revisió global de projectes.
+- STEAMLab: revisió global de projectes.
 
 ### SimulaLab
 - AulaLab: experimentació didàctica.
 - ProgramaLab: implementació del model.
 - RoboLab: proves virtuals.
-- ImmersIA: experiència immersiva.
-- RecursIA: fitxa d’indagació.
+- ImmersLab: experiència immersiva.
+- RecursLab: fitxa d’indagació.
 - AvaluaLab: avaluar hipòtesis i interpretació.
-- STEAM Connect: modelitzar el projecte.
+- STEAMLab: modelitzar el projecte.
 
 ### FormaLab
 - AulaLab: incorporar aquesta especialitat només si aporta valor a l’itinerari formatiu.
-- SituAcció: incorporar aquesta especialitat només si aporta valor a l’itinerari formatiu.
-- Currículum 360: incorporar aquesta especialitat només si aporta valor a l’itinerari formatiu.
-- Aula a Aula: incorporar aquesta especialitat només si aporta valor a l’itinerari formatiu.
-- PensaCode: incorporar aquesta especialitat només si aporta valor a l’itinerari formatiu.
+- SituLab: incorporar aquesta especialitat només si aporta valor a l’itinerari formatiu.
+- CurrículumLab: incorporar aquesta especialitat només si aporta valor a l’itinerari formatiu.
+- SessióLab: incorporar aquesta especialitat només si aporta valor a l’itinerari formatiu.
+- PensaLab: incorporar aquesta especialitat només si aporta valor a l’itinerari formatiu.
 - ProgramaLab: incorporar aquesta especialitat només si aporta valor a l’itinerari formatiu.
 - RoboLab: incorporar aquesta especialitat només si aporta valor a l’itinerari formatiu.
-- ImmersIA: incorporar aquesta especialitat només si aporta valor a l’itinerari formatiu.
-- STEAM Connect: incorporar aquesta especialitat només si aporta valor a l’itinerari formatiu.
+- ImmersLab: incorporar aquesta especialitat només si aporta valor a l’itinerari formatiu.
+- STEAMLab: incorporar aquesta especialitat només si aporta valor a l’itinerari formatiu.
 - AvaluaLab: incorporar aquesta especialitat només si aporta valor a l’itinerari formatiu.
-- InclouIA: incorporar aquesta especialitat només si aporta valor a l’itinerari formatiu.
-- RecursIA: incorporar aquesta especialitat només si aporta valor a l’itinerari formatiu.
+- InclouLab: incorporar aquesta especialitat només si aporta valor a l’itinerari formatiu.
+- RecursLab: incorporar aquesta especialitat només si aporta valor a l’itinerari formatiu.
 - EscapeLab: incorporar aquesta especialitat només si aporta valor a l’itinerari formatiu.
-- MentorIA: incorporar aquesta especialitat només si aporta valor a l’itinerari formatiu.
+- MentorLab: incorporar aquesta especialitat només si aporta valor a l’itinerari formatiu.
 - SimulaLab: incorporar aquesta especialitat només si aporta valor a l’itinerari formatiu.
 
 

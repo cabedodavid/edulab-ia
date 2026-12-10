@@ -63,14 +63,13 @@ El fitxer [index.html](index.html) és un portal estàtic, amb catàleg, filtres
 - [Guia de formacions i validació](docs/guia-formacions.md)
 - [Catàleg i sumes de verificació](downloads/SHA256SUMS.txt)
 
-## Multimèdia i compatibilitat
+## Producció multimèdia i validació
 
 - [Guia multimèdia i plataformes](docs/multimedia.md)
-- [Nomenclatura i compatibilitat](docs/nomenclatura.md)
 - [Informe de validació tècnica](docs/VALIDACIO.md)
 
 ## Distribució i límits
 
-Els 16 complements originals són v0.3.0, els cinc nous v0.1.0 i EduLab Hub v0.2.0. Les còpies portables no concedeixen accés als complements privats originals; no contenen credencials ni correu personal. Quatre paquets contenen referències globals a les apps Canva, ElevenLabs i Suno; requereixen un client compatible i permisos. VídeoLab prepara prompts i deriva a Video Generator, que no genera vídeos. No garantim gratuïtat de cap servei extern. Les derivacions són guiades i la transferència ELC entre converses és manual. No hi ha sincronització automàtica ni servidor MCP propi.
+Les còpies portables no concedeixen accés als complements privats originals; no contenen credencials ni correu personal. Quatre paquets contenen referències globals a les apps Canva, ElevenLabs i Suno; requereixen un client compatible i permisos. VídeoLab prepara prompts i deriva a Video Generator, que no genera vídeos. No garantim gratuïtat de cap servei extern. Les derivacions són guiades i la transferència ELC entre converses és manual. No hi ha sincronització automàtica ni servidor MCP propi.
 
 L’ELC 1.1 accepta contextos 1.0; els identificadors interns es mantenen. El Hub té 21 especialitats i una habilitat de coordinació. La validació tècnica és local; la validació funcional en comptes diferents i la validació externa es faran durant les formacions. La llicència de redistribució està pendent de definició per l’autor. No publiques dades personals de l’alumnat.

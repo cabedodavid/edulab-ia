@@ -54,6 +54,10 @@ El fitxer [index.html](index.html) és un portal estàtic, amb catàleg, filtres
 - [12 · Aprendre amb ritme — Primària / ESO](challenges/12.md)
 - [13 · El gran estudi multimèdia educatiu — Formació docent](challenges/13.md)
 
+## Activitats interactives
+
+- [Panderodoku](activitats/panderodoku/index.html) — joc de lògica i pensament computacional del CPEE La Panderola, amb 10 nivells progressius, pistes i comprovació d’errors. Recurs vinculat a PensaLab i InclouLab, pensat per a l’ús directe a l’aula.
+
 ## EduLab Context i documentació
 
 - [Protocol ELC v1.1](docs/EduLab-Context-v1.1.md)

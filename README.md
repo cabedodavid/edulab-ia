@@ -64,6 +64,8 @@ El fitxer [index.html](index.html) és un portal estàtic, amb catàleg, filtres
 
 - [AutonomiaLab](activitats/autonomialab/index.html) — 20 missions de vida quotidiana per practicar cura personal, aula-llar, taller, barri i presa de decisions. 11 rutines amb ordres alternatius vàlids i 19 situacions de decisió, suports visuals, pistes, lectura en veu alta si el navegador ho permet i progrés local en valencià, castellà i anglés. Vinculat a InclouLab, SimulaLab i PensaLab.
 
+- [CircuitLab](activitats/circuitlab/index.html) — laboratori virtual de circuits de corrent continu amb 20 reptes progressius, mode lliure, components connectables, mesures de tensió i intensitat, comprovació de circuits oberts, curtcircuits i sobrecàrrega en un model didàctic simplificat. Valencià, castellà i anglés. Vinculat a STEAMLab, SimulaLab i RoboLab.
+
 ## EduLab Context i documentació
 
 - [Protocol ELC v1.1](docs/EduLab-Context-v1.1.md)

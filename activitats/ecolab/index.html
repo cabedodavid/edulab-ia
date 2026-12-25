@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ca">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#22644b"><meta name="description" content="EcoLab: 20 missions de sostenibilitat i autonomia amb La Panderola.">
+<title>EcoLab · EduLab IA</title>
+<link rel="icon" href="../../assets/activity-icons/ecolab.png" type="image/png"><link rel="stylesheet" href="game.css">
+<script defer src="levels.js"></script><script defer src="engine.js"></script><script defer src="game.js"></script>
+</head>
+<body>
+<main class="shell">
+<nav class="topbar"><a href="../../index.html#activitats" class="back">← EduLab IA</a><label class="locale"><span id="langLabel">Idioma</span><select id="lang"><option value="0">Valencià</option><option value="1">Castellano</option><option value="2">English</option></select></label></nav>
+<header class="masthead">
+<div class="identity"><img src="../../assets/activity-icons/ecolab.png" alt="" class="game-logo"><div><h1>EcoLab</h1><p id="subtitle">La Panderola cap a un futur sostenible</p></div></div>
+<img src="../panderodoku/logo.png" alt="La Panderola" class="school-logo">
+</header>
+<section class="journey" id="journey" aria-label="Missions">
+<div class="journey-head"><div class="journey-name"><strong id="journeyTitle">El teu progrés</strong><span id="progressText">0 / 20</span></div><span class="stage-pill" id="stage">Residus</span></div>
+<div class="progress" role="progressbar" aria-valuemin="0" aria-valuemax="20" aria-valuenow="0" id="progress"><div id="progressBar"></div></div>
+<div id="levels" class="levels"></div>
+</section>
+<section class="mission">
+<div class="mission-text"><div class="mission-line"><span id="missionTag" class="mission-tag">MISSIÓ 01</span><span id="ods" class="ods"></span></div><h2 id="title"></h2><p id="goal"></p></div>
+<div class="mission-right"><span id="completedBadge" class="badge" hidden>✓ Superada</span><button class="btn quiet" id="hint">💡 Pista</button></div>
+<p class="hint-box" id="hintText" hidden></p>
+</section>
+<div id="sortView">
+<div class="sort-layout">
+<section class="panel" aria-labelledby="wagonTitle">
+<div class="panel-heading"><div><h2 id="wagonTitle">🚂 Vagó de residus</h2><p id="wagonHelp">Toca un residu per seleccionar-lo.</p></div><span class="mini-count" id="sortCount"></span></div>
+<div id="objects" class="objects"></div>
+<div class="selected-object" id="selectedObject" role="status" aria-live="polite"></div>
+</section>
+<section class="panel" aria-labelledby="binTitle">
+<div class="panel-heading"><div><h2 id="binTitle">Estació de reciclatge</h2><p id="binHelp">Ara toca el contenidor adequat.</p></div></div>
+<div id="bins" class="bins"></div>
+<div class="feedback" id="sortFeedback" role="status" aria-live="polite"></div><p class="small-note" id="sortNote"></p>
+</section>
+</div>
+</div>
+<div id="planView" hidden>
+<section class="scoreboard" aria-label="Objectius de la missió" id="scoreboard">
+<div class="score-head"><strong id="scoreTitle">El teu pla</strong><span id="planCount" class="mini-count"></span></div>
+<div class="scores" id="scores"></div>
+<div class="score-note" id="scoreNote"></div>
+</section>
+<div id="groups" class="groups"></div>
+<p id="planNote" class="small-note"></p>
+</div>
+<section class="response-panel">
+<div class="feedback" id="feedback" role="status" aria-live="polite"></div>
+<div class="buttons"><button class="btn ghost" id="reset">↺ Reinicia la missió</button><button class="btn primary" id="check" hidden>Comprova el pla</button><button id="next" class="btn primary" hidden>Missió següent →</button></div>
+</section>
+<details class="guide"><summary id="guideTitle">Com es juga?</summary><ol id="guideSteps"></ol><p id="guideNote"></p></details>
+<footer id="footer">CPEE La Panderola · EduLab Play</footer>
+</main></body></html>

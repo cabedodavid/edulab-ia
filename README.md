@@ -60,6 +60,8 @@ El fitxer [index.html](index.html) és un portal estàtic, amb catàleg, filtres
 
 - [Panderobot](activitats/panderobot/index.html) — joc de programació per blocs amb 20 reptes originals i dificultat progressiva: seqüències, recorreguts, bucles, condicionals i funcions. Inclou pistes, execució pas a pas, proves múltiples, valencià, castellà i anglés. Vinculat a PensaLab, ProgramaLab i InclouLab.
 
+- [PatternLab](activitats/patternlab/index.html) — 60 reptes originals en 20 nivells de patrons visuals, vagons amagats, seqüències numèriques i regles avançades. Inclou pistes, progrés local i valencià, castellà i anglés. Vinculat a PensaLab, InclouLab i STEAMLab.
+
 ## EduLab Context i documentació
 
 - [Protocol ELC v1.1](docs/EduLab-Context-v1.1.md)

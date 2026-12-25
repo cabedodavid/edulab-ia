@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ca">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#156c70">
+<meta name="description" content="PatternLab: 20 nivells de patrons i seqüències, amb 60 reptes de pensament computacional.">
+<title>PatternLab · EduLab IA</title>
+<link rel="icon" href="../panderodoku/logo.png" type="image/png">
+<link rel="stylesheet" href="game.css">
+<script defer src="game.js"></script>
+</head>
+<body>
+<main class="shell">
+<nav class="topbar" aria-label="Navegació" id="nav"><a class="back" href="../../index.html#activitats">← EduLab IA</a><label class="locale"><span id="lang-label">Idioma</span><select id="lang"><option value="0">Valencià</option><option value="1">Castellano</option><option value="2">English</option></select></label></nav>
+<header class="masthead"><img src="../panderodoku/logo.png" class="brand-mark" alt="La Panderola"><div><h1>PatternLab</h1><p id="subtitle">El tren dels patrons</p></div></header>
+<section class="levels" aria-label="Nivells" id="level-section"><div class="progress-label"><strong id="progress-text"></strong><span id="stage"></span></div><div class="progress" id="progress" role="progressbar" aria-valuemin="0" aria-valuemax="20" aria-valuenow="0"><div id="progress-bar"></div></div><div id="level-buttons" class="level-buttons"></div></section>
+<div class="game-layout">
+<section class="play" aria-labelledby="level-title">
+<div class="challenge-heading"><div><h2 id="level-title" tabindex="-1"></h2><p id="objective"></p></div><span class="challenge-count" id="challenge-count"></span></div>
+<div id="challenge-dots" class="challenge-dots" aria-hidden="true"></div>
+<div class="train-area"><!-- Repeated train cars represent each term of an ordered sequence. --><ol id="train" class="train" aria-label="Seqüència"></ol></div>
+<h3 id="choices-title">Tria el vagó que falta</h3>
+<div class="choices" id="choices" role="group" aria-labelledby="choices-title"></div>
+<div id="feedback" class="feedback" role="status" aria-live="polite"></div>
+<div class="actions"><button id="hint" class="btn" type="button">💡 Pista</button><button id="next" type="button" class="btn primary" hidden>Següent repte →</button></div>
+<p id="hint-text" class="hint" hidden></p>
+</section>
+<aside class="guide" aria-labelledby="guide-title"><h2 id="guide-title">Com es juga?</h2><ol class="instructions"><li id="guide-one"></li><li id="guide-two"></li><li id="guide-three"></li></ol><div class="guide-divider"></div><h3 id="route-title">El teu recorregut</h3><div id="route" class="route"></div><div class="guide-divider"></div><p class="access-note" id="access-note"></p><button class="btn reset" id="reset" type="button">Reinicia el progrés</button></aside>
+</div>
+<footer><span>EduLab Play · CPEE La Panderola</span><span id="footer-note">Sense comptes ni publicitat</span></footer>
+</main>
+<noscript>Cal activar JavaScript per jugar. / Activa JavaScript para jugar. / Enable JavaScript to play.</noscript>
+</body>
+</html>

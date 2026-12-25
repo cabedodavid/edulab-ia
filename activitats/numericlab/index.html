@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ca">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#205c87"><meta name="description" content="NumèricLab: 20 nivells de matemàtiques manipulatives i funcionals amb La Panderola.">
+<title>NumèricLab · EduLab IA</title>
+<link rel="icon" href="../../assets/activity-icons/numericlab.png" type="image/png"><link rel="stylesheet" href="game.css">
+<script defer src="levels.js"></script><script defer src="engine.js"></script><script defer src="game.js"></script>
+</head>
+<body>
+<main class="shell">
+<nav class="topbar"><a href="../../index.html#activitats" class="back">← EduLab IA</a><label class="locale"><span id="langLabel">Idioma</span><select id="lang"><option value="0">Valencià</option><option value="1">Castellano</option><option value="2">English</option></select></label></nav>
+<header class="masthead">
+<div class="identity"><img src="../../assets/activity-icons/numericlab.png" alt="" class="game-logo"><div><h1>NumèricLab</h1><p id="subtitle">Matemàtiques per a la vida amb La Panderola</p></div></div>
+<img src="../panderodoku/logo.png" alt="La Panderola" class="school-logo">
+</header>
+<section class="journey" id="journey" aria-label="Nivells">
+<div class="journey-head"><div class="journey-name"><strong id="journeyTitle">El teu progrés</strong><span id="progressText">0 / 60</span></div><span class="stage-pill" id="stage">Quantitats</span></div>
+<div class="progress" role="progressbar" aria-valuemin="0" aria-valuemax="60" aria-valuenow="0" id="progress"><div id="progressBar"></div></div>
+<div id="levels" class="levels"></div>
+</section>
+<section class="mission">
+<div class="mission-text"><div class="mission-line"><span id="missionTag" class="mission-tag">NIVELL 01</span><span id="levelDone" class="badge" hidden>✓ Nivell superat</span></div><h2 id="title"></h2><p id="goal"></p></div>
+<div class="mission-right"><div id="challenges" class="challenges" aria-label="Reptes"></div><button class="btn quiet" id="hint">💡 Pista</button></div>
+<p class="hint-box" id="hintText" hidden></p>
+</section>
+<section class="play-panel panel" id="play" aria-labelledby="activityTitle">
+<div class="panel-heading"><h2 id="activityTitle">Activitat</h2><span class="mini-count" id="caseProgress"></span></div>
+<div id="work" class="work"></div>
+<div id="feedback" class="feedback" role="status" aria-live="polite"></div>
+<div class="buttons"><button class="btn ghost" id="reset">↺ Reinicia</button><button class="btn primary" id="check">Comprova</button><button id="next" class="btn primary" hidden>Següent repte →</button></div>
+</section>
+<details class="guide"><summary id="guideTitle">Com es juga?</summary><ol id="guideSteps"></ol><p id="guideNote"></p></details>
+<footer id="footer">CPEE La Panderola · EduLab Play</footer>
+</main></body></html>

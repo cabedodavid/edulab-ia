@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ca">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#71345d"><meta name="description" content="DebugLab: 20 missions de depuració de programes per blocs amb la Panderola.">
+<title>DebugLab · EduLab IA</title>
+<link rel="icon" href="../../assets/activity-icons/debuglab.png" type="image/png"><link rel="stylesheet" href="game.css">
+<script defer src="levels.js"></script><script defer src="engine.js"></script><script defer src="game.js"></script>
+</head>
+<body>
+<main class="shell">
+<nav class="topbar"><a href="../../index.html#activitats" class="back">← EduLab IA</a><label class="locale"><span id="langLabel">Idioma</span><select id="lang"><option value="0">Valencià</option><option value="1">Castellano</option><option value="2">English</option></select></label></nav>
+<header class="masthead">
+<div class="identity"><img src="../../assets/activity-icons/debuglab.png" alt="" class="game-logo"><div><h1>DebugLab</h1><p id="subtitle">Taller de reparació de programes</p></div></div>
+<img src="../panderodoku/logo.png" alt="La Panderola" class="school-logo">
+</header>
+<section class="journey" aria-label="Nivells" id="journey">
+<div class="journey-head"><div class="journey-name"><strong id="journeyTitle">El teu progrés</strong><span id="progressText">0 / 20</span></div><span class="stage-pill" id="stage">Seqüències</span></div>
+<div class="progress" role="progressbar" aria-valuemin="0" aria-valuemax="20" aria-valuenow="0" id="progress"><div id="progressBar"></div></div>
+<div id="levels" class="levels"></div>
+</section>
+<section class="mission">
+<div><span id="missionTag" class="mission-tag">REPTE 01</span><h2 id="title"></h2><p id="goal"></p></div>
+<div class="mission-right"><span id="completedBadge" class="badge" hidden>✓ Superat</span><button class="btn quiet" id="hint">💡 Pista</button></div>
+<p class="hint-box" id="hintText" hidden></p>
+</section>
+<div class="workspace">
+<section class="panel program-panel" aria-labelledby="programTitle">
+<div class="panel-heading"><div><h2 id="programTitle">Programa</h2><p id="programHelp">Canvia els blocs que cregues incorrectes.</p></div><span id="changed" class="change-count"></span></div>
+<div class="code-board"><div class="code-cap"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span><span id="codeCap">INICI</span></div><div id="program" class="program"></div><div id="endCap" class="end-cap">FI</div></div>
+<div class="actions"><button class="btn primary" id="run">▶ Executa totes les proves</button><button class="btn ghost" id="reset">↺ Reinicia el codi</button></div>
+</section>
+<section class="panel tests-panel" aria-labelledby="testsTitle">
+<div class="panel-heading"><div><h2 id="testsTitle">Banc de proves</h2><p id="testsHelp">Tots els casos han de donar el resultat esperat.</p></div><span id="testCount" class="test-count"></span></div>
+<div id="testCards" class="test-cards"></div>
+<section class="trace-section" aria-labelledby="traceTitle">
+<div class="trace-head"><div><h3 id="traceTitle">Depurador pas a pas</h3><span id="traceHelp">Selecciona un cas de prova.</span></div><span class="step-tag" id="stepTag"></span></div>
+<div class="load-display"><div><span id="loadLabel">Càrrega actual</span><strong id="loadValue">0</strong><span id="unit">paquets</span></div><div id="parcels" class="parcels" aria-hidden="true"></div></div>
+<div class="trace-controls"><button class="btn ghost" id="stepBack" disabled>←</button><button class="btn secondary" id="step">Pas següent →</button><button class="btn quiet" id="traceReset">↺</button></div>
+<div id="traceEvent" class="trace-event" role="status" aria-live="polite"></div>
+</section>
+<div id="feedback" class="feedback" role="status" aria-live="polite"></div>
+<button class="btn primary next" id="next" hidden>Repte següent →</button>
+</section>
+</div>
+<details class="guide"><summary id="guideTitle">Com es juga?</summary><ol id="guideSteps"></ol><p id="guideNote"></p></details>
+<footer id="footer">CPEE La Panderola · EduLab Play</footer>
+</main>
+</body></html>

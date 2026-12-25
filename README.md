@@ -62,6 +62,8 @@ El fitxer [index.html](index.html) és un portal estàtic, amb catàleg, filtres
 
 - [PatternLab](activitats/patternlab/index.html) — 60 reptes originals en 20 nivells de patrons visuals, vagons amagats, seqüències numèriques i regles avançades. Inclou pistes, progrés local i valencià, castellà i anglés. Vinculat a PensaLab, InclouLab i STEAMLab.
 
+- [AutonomiaLab](activitats/autonomialab/index.html) — 20 missions de vida quotidiana per practicar cura personal, aula-llar, taller, barri i presa de decisions. 11 rutines amb ordres alternatius vàlids i 19 situacions de decisió, suports visuals, pistes, lectura en veu alta si el navegador ho permet i progrés local en valencià, castellà i anglés. Vinculat a InclouLab, SimulaLab i PensaLab.
+
 ## EduLab Context i documentació
 
 - [Protocol ELC v1.1](docs/EduLab-Context-v1.1.md)
